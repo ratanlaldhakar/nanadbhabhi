@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-warm-white: #FDFBF7;
+  --color-soft-ivory: #F6F0E4;
+  --color-antique-gold: #B89B55;
+  --color-dark-gold: #80672D;
+  --color-charcoal: #2B2723;
+  --color-maroon: #5A0F24;
+
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Jost", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #FDFBF7;
+    color: #2B2723;
+    font-family: var(--font-sans);
+  }
+
+  /* Restored automatically only if ENABLE_SMOOTH_SCROLL is set to false */
+  html.native-smooth-scroll {
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+}
+
+.safe-bottom {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Warm frosted glassmorphism with solid ivory fallback */
+.glass-warm {
+  background-color: #FDFBF7;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 0 12px 32px rgba(43, 39, 35, 0.14);
+}
+.glass-warm-sheet {
+  background-color: #FDFBF7;
+  border-top: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 -16px 44px rgba(43, 39, 35, 0.18);
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass-warm {
+    background-color: rgba(255, 250, 242, 0.55);
+    -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: blur(18px);
+  }
+  .glass-warm-sheet {
+    background-color: rgba(255, 250, 242, 0.78);
+    -webkit-backdrop-filter: blur(22px);
+    backdrop-filter: blur(22px);
+  }
+}
+
+/* Custom subtle scrollbars for filter strip & modal */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Editorial hairlines */
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(184, 155, 85, 0.55) 20%,
+    rgba(184, 155, 85, 0.85) 50%,
+    rgba(184, 155, 85, 0.55) 80%,
+    transparent 100%
+  );
+}
