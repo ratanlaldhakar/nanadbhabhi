@@ -196,7 +196,7 @@ export default function Hero() {
 
       {/* Decorative gold border aligned to navbar center; bottom edge softly dissolves so no hard partition appears */}
       <div
-        className="hidden md:block pointer-events-none absolute top-[47px] inset-x-6 lg:inset-x-8 bottom-0 rounded-t-3xl border-t border-x border-[#B89B55]/30"
+        className="hidden md:block pointer-events-none absolute top-[2.9375rem] inset-x-6 lg:inset-x-8 bottom-0 rounded-t-3xl border-t border-x border-[#B89B55]/30"
         style={{
           maskImage: 'linear-gradient(180deg, black 0%, black 62%, transparent 100%)',
           WebkitMaskImage:
@@ -272,9 +272,9 @@ export default function Hero() {
 
         {/* Right: Taller Full-Height Editorial Video Showcase (gently zooms 1 → 1.08 on scroll) */}
         <div className="lg:col-span-5 flex justify-center lg:justify-end">
-          <div className="relative h-[72vh] max-h-[650px] min-h-[480px] aspect-[9/16]">
+          <div className="relative h-[72vh] max-h-[40.625rem] min-h-[30rem] aspect-[9/16]">
             <div
-              className="hidden sm:block absolute -top-3.5 -right-3.5 -bottom-3.5 left-5 border border-[#B89B55]/45 rounded-t-[200px] rounded-b-2xl"
+              className="hidden sm:block absolute -top-3.5 -right-3.5 -bottom-3.5 left-5 border border-[#B89B55]/45 rounded-t-[12.5rem] rounded-b-2xl"
               style={{
                 maskImage: 'linear-gradient(180deg, black 0%, black 76%, transparent 100%)',
                 WebkitMaskImage:
@@ -282,7 +282,7 @@ export default function Hero() {
               }}
               aria-hidden="true"
             />
-            <div className="relative overflow-hidden rounded-t-[200px] rounded-b-2xl w-full h-full bg-[#F6F0E4] border border-[#B89B55]/25">
+            <div className="relative overflow-hidden rounded-t-[12.5rem] rounded-b-2xl w-full h-full bg-[#F6F0E4] border border-[#B89B55]/25">
               <motion.div
                 style={mediaStyle}
                 className="w-full h-full will-change-transform origin-center"
@@ -318,7 +318,7 @@ export default function Hero() {
                 className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#F6F0E4]/90 via-[#F6F0E4]/30 to-transparent"
                 aria-hidden="true"
               />
-              <div className="absolute bottom-3.5 inset-x-5 flex items-center justify-between text-[10px] tracking-[0.22em] uppercase text-[#2B2723]">
+              <div className="absolute bottom-3.5 inset-x-4 lg:inset-x-5 flex items-center justify-between gap-2 text-[11px] lg:text-[0.6875rem] tracking-[0.16em] lg:tracking-[0.2em] uppercase text-[#2B2723] whitespace-nowrap">
                 <span>Custom Creations</span>
                 <span className="text-[#80672D]">NB Atelier</span>
               </div>
@@ -338,10 +338,10 @@ export default function Hero() {
         aria-label="Scroll to Our Story"
         className="hidden md:flex flex-col items-center gap-2 absolute bottom-12 left-1/2 -translate-x-1/2 text-[#80672D] hover:text-[#2B2723] transition-colors z-30"
       >
-        <span className="text-[10px] font-medium tracking-[0.34em] uppercase">
+        <span className="text-[11px] font-medium tracking-[0.34em] uppercase">
           Scroll
         </span>
-        <span className="relative w-[22px] h-[34px] rounded-full border-[1.5px] border-[#B89B55] flex justify-center pt-1.5">
+        <span className="relative w-[1.375rem] h-[2.125rem] rounded-full border-[1.5px] border-[#B89B55] flex justify-center pt-1.5">
           <motion.span
             className="w-[3px] h-[6px] rounded-full bg-[#80672D] block"
             animate={

@@ -166,7 +166,7 @@ export default function Footer() {
             <p className="text-[11px] tracking-[0.32em] uppercase text-[#80672D] mb-2.5">
               NB – Nanad Bhabhi · Bhilwara
             </p>
-            <h2 className="font-serif text-[38px] lg:text-[50px] leading-[1.06] text-[#2B2723] flex flex-wrap gap-x-[0.26em]">
+            <h2 className="font-serif text-[2.375rem] lg:text-[3.125rem] leading-[1.06] text-[#2B2723] flex flex-wrap gap-x-[0.26em]">
               {headingWords.map((word, idx) => (
                 <motion.span
                   key={word}
@@ -326,7 +326,7 @@ export default function Footer() {
               href={BOUTIQUE_INFO.mapShortUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="block mt-4 overflow-hidden rounded-xl border border-[#B89B55]/35 bg-[#FDFBF7] shadow-[0_8px_22px_rgba(43,39,35,0.06)] h-[112px] relative group"
+              className="block mt-4 overflow-hidden rounded-xl border border-[#B89B55]/35 bg-[#FDFBF7] shadow-[0_8px_22px_rgba(43,39,35,0.06)] h-[7rem] relative group"
               aria-label="Open NB – Nanad Bhabhi location in Google Maps"
             >
               {isDesktopFooter && (

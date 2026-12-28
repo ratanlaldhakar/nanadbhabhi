@@ -328,7 +328,7 @@ export default function AboutPage() {
       <div className="hidden md:block">
         {/* 1. Full-Screen Editorial Hero Banner with 3D Pop-Out Arch Model */}
         <section className="relative bg-[#F6F0E4] min-h-[100svh] flex items-center pt-28 pb-16 overflow-x-clip">
-          <div className="w-full max-w-[1320px] mx-auto px-10 lg:px-14 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          <div className="w-full max-w-[82.5rem] mx-auto px-10 lg:px-14 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             <motion.div
               initial={shouldReduceMotion ? false : { opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
@@ -350,19 +350,19 @@ export default function AboutPage() {
                 Our Story
               </p>
 
-              <h1 className="font-serif text-[52px] lg:text-[64px] leading-[1.06] text-[#2B2723]">
+              <h1 className="font-serif text-[3.25rem] lg:text-[4rem] leading-[1.06] text-[#2B2723]">
                 Crafted with Grace,{' '}
                 <span className="block italic text-[#5A0F24]">Tailored for You</span>
               </h1>
 
-              <p className="mt-6 text-[18px] leading-[1.7] text-[#2B2723]/80 max-w-xl">
+              <p className="mt-6 text-[1.125rem] leading-[1.7] text-[#2B2723]/80 max-w-xl">
                 Welcome to NB – Nanad Bhabhi, an ethnic, bridal, and party wear
                 boutique in Bapu Nagar, Bhilwara, Rajasthan. We focus on thoughtful
                 customisation and timeless silhouettes designed to celebrate every
                 occasion with confidence and elegance.
               </p>
 
-              <p className="mt-4 font-serif italic text-[22px] text-[#5A0F24]">
+              <p className="mt-4 font-serif italic text-[1.375rem] text-[#5A0F24]">
                 “{BOUTIQUE_INFO.tagline}”
               </p>
 
@@ -392,21 +392,21 @@ export default function AboutPage() {
               transition={{ duration: 0.75, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
               className="lg:col-span-5 flex justify-center"
             >
-              <PopOutArchPortrait className="w-full max-w-[400px] lg:max-w-[460px] pt-[14%]" />
+              <PopOutArchPortrait className="w-full max-w-[25rem] lg:max-w-[28.75rem] pt-[14%]" />
             </motion.div>
           </div>
         </section>
 
         {/* 2. Boutique Pillars */}
         <section className="bg-[#FDFBF7] py-24">
-          <div className="max-w-[1320px] mx-auto px-10 lg:px-14">
+          <div className="max-w-[82.5rem] mx-auto px-10 lg:px-14">
             <div className="text-center max-w-2xl mx-auto mb-12">
               <p className="text-[11px] tracking-[0.32em] uppercase text-[#80672D] inline-flex items-center gap-3 mb-3">
                 <span className="w-6 h-[1px] bg-[#B89B55]" />
                 <span>What We Stand For</span>
                 <span className="w-6 h-[1px] bg-[#B89B55]" />
               </p>
-              <h2 className="font-serif text-[48px] leading-[1.08] text-[#2B2723]">
+              <h2 className="font-serif text-[3rem] leading-[1.08] text-[#2B2723]">
                 Crafted Around <span className="italic text-[#5A0F24]">You</span>
               </h2>
             </div>
@@ -418,10 +418,10 @@ export default function AboutPage() {
                   className="bg-[#F6F0E4]/65 border border-[#B89B55]/30 rounded-2xl p-7 lg:p-9 transition-colors hover:border-[#B89B55]/65"
                 >
                   <Icon className="w-6 h-6 text-[#80672D] mb-4" strokeWidth={1.35} />
-                  <h3 className="font-serif text-[26px] text-[#2B2723] leading-snug">
+                  <h3 className="font-serif text-[1.625rem] text-[#2B2723] leading-snug">
                     {title}
                   </h3>
-                  <p className="mt-2.5 text-[15px] leading-relaxed text-[#2B2723]/75">
+                  <p className="mt-2.5 text-[0.9375rem] leading-relaxed text-[#2B2723]/75">
                     {text}
                   </p>
                 </div>
@@ -432,14 +432,14 @@ export default function AboutPage() {
 
         {/* 3. Inside the Boutique */}
         <section className="bg-[#F6F0E4] pt-24 pb-32">
-          <div className="max-w-[1320px] mx-auto px-10 lg:px-14">
+          <div className="max-w-[82.5rem] mx-auto px-10 lg:px-14">
             <div className="text-center max-w-2xl mx-auto mb-12">
               <p className="text-[11px] tracking-[0.32em] uppercase text-[#80672D] inline-flex items-center gap-3 mb-3">
                 <span className="w-6 h-[1px] bg-[#B89B55]" />
                 <span>Inside Our Studio</span>
                 <span className="w-6 h-[1px] bg-[#B89B55]" />
               </p>
-              <h2 className="font-serif text-[48px] leading-[1.08] text-[#2B2723]">
+              <h2 className="font-serif text-[3rem] leading-[1.08] text-[#2B2723]">
                 Boutique <span className="italic text-[#5A0F24]">Moments</span>
               </h2>
             </div>

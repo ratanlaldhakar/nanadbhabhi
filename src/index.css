@@ -83,3 +83,24 @@
     transparent 100%
   );
 }
+
+/* ============================================================
+ * PROPORTIONAL DESKTOP SCALING (>=1024px ONLY)
+ * Keeps exact 1920x950 proportions (root = 16px) on laptops.
+ * Mobile (<768px) and tablet (768px–1023px) stay untouched.
+ * ============================================================ */
+@media (min-width: 1024px) {
+  html {
+    font-size: clamp(12px, min(0.8333vw, 1.684vh), 16px);
+  }
+
+  /* Ensure small labels, badges & nav links never drop below 11px */
+  header nav a,
+  .text-xs {
+    font-size: max(11px, 0.75rem);
+  }
+  .text-\[10px\],
+  .text-\[10\.5px\] {
+    font-size: 11px;
+  }
+}

@@ -56,7 +56,7 @@ function LookbookCard({ product, idx, shouldReduceMotion }) {
           className="flex flex-col focus:outline-none"
         >
           {/* Tall 3:4 Arched Image Frame */}
-          <div className="relative overflow-hidden rounded-t-[180px] rounded-b-sm bg-[#F6F0E4] aspect-[3/4]">
+          <div className="relative overflow-hidden rounded-t-[11.25rem] rounded-b-sm bg-[#F6F0E4] aspect-[3/4]">
             <div className="relative w-full h-full">
               <img
                 src={product.image}
@@ -91,7 +91,7 @@ function LookbookCard({ product, idx, shouldReduceMotion }) {
             <span className="text-[10px] tracking-[0.26em] text-[#80672D] font-medium">
               {serial}
             </span>
-            <h3 className="mt-1 font-serif text-[17px] md:text-[21px] text-[#2B2723] group-hover:text-[#80672D] transition-colors leading-snug line-clamp-2">
+            <h3 className="mt-1 font-serif text-[17px] md:text-[1.3125rem] text-[#2B2723] group-hover:text-[#80672D] transition-colors leading-snug line-clamp-2">
               {product.name}
             </h3>
             {!isPlaceholderText(product.colours) && (
@@ -190,7 +190,7 @@ export default function Collections() {
       {/* Seamless Arch-Shaped Top Edge: Our Story (#F6F0E4) shows directly behind with NO flat strip or hard line */}
       <div
         ref={archRef}
-        className="relative w-full h-11 sm:h-14 md:h-16 lg:h-[74px] mb-[-1px] pointer-events-none"
+        className="relative w-full h-11 sm:h-14 md:h-16 lg:h-[4.625rem] mb-[-1px] pointer-events-none"
         aria-hidden="true"
       >
         <motion.div
@@ -256,7 +256,7 @@ export default function Collections() {
           style={shouldReduceMotion ? undefined : { y: sectionSlideY }}
           className="will-change-transform"
         >
-          <div ref={headerRef} className="max-w-[1400px] mx-auto px-5 md:px-8 lg:px-14">
+          <div ref={headerRef} className="max-w-[87.5rem] mx-auto px-5 md:px-8 lg:px-14">
             {/* Header: scroll-linked sequential reveal (Label -> Heading -> Text) */}
             <div className="text-center max-w-2xl mx-auto">
               <motion.p
@@ -270,14 +270,14 @@ export default function Collections() {
 
               <motion.h2
                 style={shouldReduceMotion ? undefined : { opacity: titleOpacity, y: titleY }}
-                className="font-serif text-[36px] md:text-[56px] lg:text-[64px] leading-[1.05] text-[#2B2723] will-change-transform"
+                className="font-serif text-[36px] md:text-[3.5rem] lg:text-[4rem] leading-[1.05] text-[#2B2723] will-change-transform"
               >
                 Our <span className="italic text-[#5A0F24]">Collections</span>
               </motion.h2>
 
               <motion.p
                 style={shouldReduceMotion ? undefined : { opacity: descOpacity, y: descY }}
-                className="mt-3 text-[15px] md:text-[17px] text-[#2B2723]/70 will-change-transform"
+                className="mt-3 text-[15px] md:text-[1.0625rem] text-[#2B2723]/70 will-change-transform"
               >
                 Curated bridal, ethnic, and party wear — tap any silhouette for details
                 and custom WhatsApp enquiries.
@@ -290,7 +290,7 @@ export default function Collections() {
             style={shouldReduceMotion ? undefined : { opacity: tabsOpacity, y: tabsY }}
             className="mt-7 md:mt-10 bg-[#FDFBF7] border-b border-[#B89B55]/18 will-change-transform"
           >
-            <div className="max-w-[1400px] mx-auto px-5 md:px-8 lg:px-14">
+            <div className="max-w-[87.5rem] mx-auto px-5 md:px-8 lg:px-14">
               <div
                 className="flex items-center justify-start sm:justify-center gap-6 md:gap-9 overflow-x-auto no-scrollbar"
                 role="tablist"
@@ -331,7 +331,7 @@ export default function Collections() {
           </motion.div>
 
           {/* Editorial Lookbook Grid */}
-          <div className="max-w-[1400px] mx-auto px-5 md:px-8 lg:px-14">
+          <div className="max-w-[87.5rem] mx-auto px-5 md:px-8 lg:px-14">
             <motion.div
               layout
               className="mt-8 md:mt-14 grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 md:gap-x-7 md:gap-y-12 lg:pb-12"

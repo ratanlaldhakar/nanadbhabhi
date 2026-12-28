@@ -533,7 +533,7 @@ export default function ProductDetailPage() {
 
       {/* ==================== DESKTOP (>=768px) — UNCHANGED ==================== */}
       <div className="hidden md:flex min-h-[calc(100vh-20px)] pt-24 pb-10 items-center">
-        <div className="max-w-[1360px] mx-auto w-full px-8 lg:px-14 grid grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="max-w-[85rem] mx-auto w-full px-8 lg:px-14 grid grid-cols-12 gap-10 lg:gap-14 items-center">
           <motion.div
             initial={shouldReduceMotion ? false : { opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
@@ -548,7 +548,7 @@ export default function ProductDetailPage() {
                     type="button"
                     onClick={() => setActiveMediaIdx(idx)}
                     aria-label={`View ${item.label}`}
-                    className={`relative w-[68px] lg:w-[76px] aspect-[3/4] overflow-hidden rounded-lg bg-[#F6F0E4] transition-all cursor-pointer ${
+                    className={`relative w-[4.25rem] lg:w-[4.75rem] aspect-[3/4] overflow-hidden rounded-lg bg-[#F6F0E4] transition-all cursor-pointer ${
                       idx === activeMediaIdx
                         ? 'ring-2 ring-[#B89B55] ring-offset-2 ring-offset-[#FDFBF7]'
                         : 'opacity-65 hover:opacity-100'
@@ -571,7 +571,7 @@ export default function ProductDetailPage() {
               </div>
             )}
 
-            <div className="relative flex-1 max-w-[460px] max-h-[80vh] aspect-[3/4] overflow-hidden rounded-t-[240px] rounded-b-md bg-[#F6F0E4] shadow-[0_20px_54px_rgba(43,39,35,0.08)]">
+            <div className="relative flex-1 max-w-[28.75rem] max-h-[80vh] aspect-[3/4] overflow-hidden rounded-t-[15rem] rounded-b-md bg-[#F6F0E4] shadow-[0_20px_54px_rgba(43,39,35,0.08)]">
               {activeMedia.type === 'video' ? (
                 <DetailVideo product={product} videoId={`detail-desk-${product.id}`} />
               ) : (
@@ -633,12 +633,12 @@ export default function ProductDetailPage() {
                 ))}
             </div>
 
-            <h1 className="font-serif text-[40px] lg:text-[50px] leading-[1.06] text-[#2B2723]">
+            <h1 className="font-serif text-[2.5rem] lg:text-[3.125rem] leading-[1.06] text-[#2B2723]">
               {product.name}
             </h1>
 
             {descText && (
-              <p className="mt-4 text-[16px] leading-[1.65] text-[#2B2723]/80 max-w-xl">
+              <p className="mt-4 text-[1rem] leading-[1.65] text-[#2B2723]/80 max-w-xl">
                 {descText}
               </p>
             )}
@@ -730,8 +730,8 @@ export default function ProductDetailPage() {
       {/* ==================== YOU MAY ALSO LIKE ==================== */}
       {relatedProducts.length > 0 && (
         <section className="bg-[#F6F0E4] border-t border-[#B89B55]/20 pt-12 pb-16 md:py-20 overflow-x-clip">
-          <div className="max-w-[1360px] mx-auto px-4 md:px-8 lg:px-14">
-            <h2 className="font-serif text-[28px] md:text-[42px] text-[#2B2723] text-center mb-7 md:mb-12">
+          <div className="max-w-[85rem] mx-auto px-4 md:px-8 lg:px-14">
+            <h2 className="font-serif text-[28px] md:text-[2.625rem] text-[#2B2723] text-center mb-7 md:mb-12">
               You May Also <span className="italic text-[#5A0F24]">Like</span>
             </h2>
 

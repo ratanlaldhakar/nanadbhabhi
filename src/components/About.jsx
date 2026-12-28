@@ -34,7 +34,7 @@ function JaaliMandalaCorner() {
       viewBox="0 0 360 360"
       fill="none"
       aria-hidden="true"
-      className="hidden md:block pointer-events-none select-none absolute -top-20 -right-20 w-[420px] lg:w-[500px] h-[420px] lg:h-[500px] text-[#B89B55] opacity-[0.11]"
+      className="hidden md:block pointer-events-none select-none absolute -top-20 -right-20 w-[26.25rem] lg:w-[31.25rem] h-[26.25rem] lg:h-[31.25rem] text-[#B89B55] opacity-[0.11]"
     >
       <circle cx="180" cy="180" r="168" stroke="currentColor" strokeWidth="0.8" />
       <circle cx="180" cy="180" r="144" stroke="currentColor" strokeWidth="0.6" strokeDasharray="3 5" />
@@ -88,12 +88,12 @@ function StoryPopOutArch({ archStyle, modelStyle, size = 'mobile' }) {
 
   const outerClasses =
     size === 'desktop'
-      ? 'relative mx-auto lg:mx-0 pt-[70px] pb-4 flex justify-center'
+      ? 'relative mx-auto lg:mx-0 pt-[4.375rem] pb-4 flex justify-center'
       : 'relative mx-auto w-[85%] max-w-[330px] pt-[16%] pb-4';
 
   const archBoxClasses =
     size === 'desktop'
-      ? 'relative h-[62vh] lg:h-[68vh] max-h-[640px] min-h-[440px] aspect-[4/4.5]'
+      ? 'relative h-[62vh] lg:h-[68vh] max-h-[40rem] min-h-[27.5rem] aspect-[4/4.5]'
       : 'relative w-full aspect-[4/4.5]';
 
   return (
@@ -230,7 +230,7 @@ export default function About() {
     <section
       ref={sectionRef}
       id="about"
-      className="relative z-10 bg-[#F6F0E4] min-h-[100svh] md:min-h-[100vh] flex items-center pt-20 pb-24 md:pt-[100px] md:pb-[152px] overflow-x-clip"
+      className="relative z-10 bg-[#F6F0E4] min-h-[100svh] md:min-h-[100vh] flex items-center pt-20 pb-24 md:pt-[6.25rem] md:pb-[9.5rem] overflow-x-clip"
     >
       {/* Soft faded top edge sliding seamlessly up over the sticky Hero */}
       <div
@@ -252,7 +252,7 @@ export default function About() {
 
       <motion.div
         style={exitStyle}
-        className="relative z-10 max-w-7xl md:max-w-[1320px] mx-auto w-full px-4 md:px-10 lg:px-14 will-change-transform"
+        className="relative z-10 max-w-7xl md:max-w-[82.5rem] mx-auto w-full px-4 md:px-10 lg:px-14 will-change-transform"
       >
         {/* MOBILE ONLY (<768px): UNCHANGED */}
         <div className="md:hidden text-center">
@@ -344,14 +344,14 @@ export default function About() {
             {/* 2. Heading (64px on large desktop) */}
             <motion.h2
               style={headingStyle}
-              className="font-serif md:text-[52px] lg:text-[64px] leading-[1.06] text-[#2B2723] will-change-transform"
+              className="font-serif md:text-[3.25rem] lg:text-[4rem] leading-[1.06] text-[#2B2723] will-change-transform"
             >
               {ABOUT_CONTENT.heading}
             </motion.h2>
 
             {/* 4. Body Text (18px) + 3 Highlight Cards */}
             <motion.div style={textStyle} className="will-change-transform">
-              <div className="mt-7 space-y-4 text-[18px] leading-[1.68] text-[#2B2723]/80 max-w-xl">
+              <div className="mt-7 space-y-4 text-[1.125rem] leading-[1.68] text-[#2B2723]/80 max-w-xl">
                 {visibleParagraphs.map((text, idx) => (
                   <p key={idx}>{text}</p>
                 ))}
@@ -370,10 +370,10 @@ export default function About() {
                       className="w-5 h-5 text-[#80672D] mb-3"
                       strokeWidth={1.35}
                     />
-                    <h3 className="font-serif text-[19px] leading-snug text-[#2B2723]">
+                    <h3 className="font-serif text-[1.1875rem] leading-snug text-[#2B2723]">
                       {title}
                     </h3>
-                    <p className="mt-1.5 text-[13px] leading-relaxed text-[#2B2723]/70">
+                    <p className="mt-1.5 text-[0.8125rem] leading-relaxed text-[#2B2723]/70">
                       {line}
                     </p>
                   </div>

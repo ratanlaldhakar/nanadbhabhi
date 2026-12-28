@@ -133,7 +133,7 @@ export default function VisitUs() {
         </motion.p>
       </div>
 
-      <div className="max-w-[1200px] mx-auto px-5 md:px-8">
+      <div className="max-w-[75rem] mx-auto px-5 md:px-8">
         {/* Opacity-only reveal wrapper — NO scale or transform animations on the map or its parents */}
         <motion.div
           initial={shouldReduceMotion ? false : { opacity: 0 }}
@@ -165,10 +165,10 @@ export default function VisitUs() {
                   <p className="text-[10px] tracking-[0.3em] uppercase text-[#80672D] mb-2">
                     Boutique Location
                   </p>
-                  <h2 className="font-serif text-[42px] leading-[1.05] text-[#2B2723]">
+                  <h2 className="font-serif text-[2.625rem] leading-[1.05] text-[#2B2723]">
                     Visit <span className="italic text-[#5A0F24]">Us</span>
                   </h2>
-                  <p className="mt-2.5 text-[14.5px] leading-relaxed text-[#2B2723]/75">
+                  <p className="mt-2.5 text-[0.90625rem] leading-relaxed text-[#2B2723]/75">
                     Step into our boutique for personal styling and custom consultations.
                   </p>
                 </div>
@@ -252,7 +252,7 @@ export default function VisitUs() {
             {/* Map Column (single iframe — 320px on mobile, 560px on desktop, nothing floating on top) */}
             <div className="lg:col-span-6 w-full">
               <div
-                className="relative w-full h-[320px] lg:h-[560px] overflow-hidden rounded-2xl lg:rounded-none border border-[#B89B55]/35 lg:border-0 bg-[#F6F0E4] shadow-[0_12px_30px_rgba(43,39,35,0.06)] lg:shadow-none"
+                className="relative w-full h-[320px] lg:h-[35rem] overflow-hidden rounded-2xl lg:rounded-none border border-[#B89B55]/35 lg:border-0 bg-[#F6F0E4] shadow-[0_12px_30px_rgba(43,39,35,0.06)] lg:shadow-none"
                 style={{ position: 'relative', width: '100%', overflow: 'hidden' }}
               >
                 <iframe

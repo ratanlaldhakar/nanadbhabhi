@@ -167,11 +167,13 @@ export default function Header() {
       )}
 
       <header
-        className={`fixed z-40 transition-all duration-500 items-center top-3 inset-x-3.5 md:top-4 md:inset-x-6 lg:mx-auto lg:max-w-6xl h-14 md:h-[62px] rounded-full backdrop-blur-md border border-[#B89B55]/35 ${usesMobileFloatingButtons ? 'hidden md:flex' : 'flex'
-          } ${scrolled
+        className={`fixed z-40 transition-all duration-500 items-center top-3 inset-x-3.5 md:top-4 md:inset-x-6 lg:mx-auto lg:max-w-6xl h-14 md:h-[3.875rem] rounded-full backdrop-blur-md border border-[#B89B55]/35 ${
+          usesMobileFloatingButtons ? 'hidden md:flex' : 'flex'
+        } ${
+          scrolled
             ? 'bg-[#FDFBF7]/80 shadow-[0_10px_34px_rgba(43,39,35,0.1)]'
             : 'bg-[#FDFBF7]/58 shadow-[0_8px_30px_rgba(43,39,35,0.07)]'
-          }`}
+        }`}
       >
         <div className="w-full px-4 md:px-6 flex items-center justify-between gap-4">
           {/* Logo */}
@@ -190,7 +192,7 @@ export default function Header() {
               <span className="block font-serif text-[15px] md:text-lg tracking-[0.16em] md:tracking-[0.18em] text-[#2B2723] uppercase">
                 Nanad Bhabhi
               </span>
-              <span className="hidden md:block text-[10px] tracking-[0.26em] text-[#80672D] uppercase mt-0.5">
+              <span className="hidden md:block text-[11px] tracking-[0.26em] text-[#80672D] uppercase mt-0.5">
                 Bhilwara
               </span>
             </div>
@@ -202,9 +204,10 @@ export default function Header() {
               const active = isActiveRoute(link);
               return renderNavLink(
                 link,
-                `text-[12px] tracking-[0.2em] uppercase transition-colors relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:bg-[#B89B55] after:transition-all after:duration-300 ${active
-                  ? 'text-[#80672D] after:w-full'
-                  : 'text-[#2B2723]/80 hover:text-[#80672D] after:w-0 hover:after:w-full'
+                `text-[max(11px,0.75rem)] tracking-[0.2em] uppercase transition-colors relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:bg-[#B89B55] after:transition-all after:duration-300 ${
+                  active
+                    ? 'text-[#80672D] after:w-full'
+                    : 'text-[#2B2723]/80 hover:text-[#80672D] after:w-0 hover:after:w-full'
                 }`
               );
             })}

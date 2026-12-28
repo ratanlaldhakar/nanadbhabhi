@@ -129,9 +129,9 @@ function DesktopMagazineCard({ product, idx, shouldReduceMotion }) {
               )}
             </motion.div>
 
-            {/* Sliding "View Details" pill ONLY — zero dark/grey photo overlay */}
+            {/* Solid warm ivory "View Details" pill — crisp contrast, zero dark/grey photo haze */}
             <div className="pointer-events-none absolute inset-x-0 bottom-5 flex justify-center">
-              <span className="translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] inline-flex items-center justify-center rounded-full bg-[#FDFBF7]/92 backdrop-blur-sm border border-[#B89B55]/60 px-6 py-2.5 text-[10px] font-medium tracking-[0.22em] uppercase text-[#2B2723] shadow-[0_8px_22px_rgba(43,39,35,0.12)]">
+              <span className="translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] inline-flex items-center justify-center rounded-full bg-[#FDFBF7] border border-[#B89B55]/80 px-6 py-2.5 text-[11px] font-medium tracking-[0.2em] uppercase text-[#2B2723] shadow-[0_10px_26px_rgba(43,39,35,0.16)]">
                 View Details
               </span>
             </div>
@@ -140,10 +140,10 @@ function DesktopMagazineCard({ product, idx, shouldReduceMotion }) {
 
         {/* Centred Editorial Caption */}
         <div className="pt-5 text-center">
-          <p className="text-[10px] tracking-[0.26em] uppercase text-[#80672D]">
+          <p className="text-[11px] tracking-[0.24em] uppercase text-[#80672D]">
             {product.category}
           </p>
-          <h2 className="mt-1.5 font-serif text-[23px] leading-snug text-[#2B2723] group-hover:text-[#80672D] transition-colors line-clamp-2">
+          <h2 className="mt-1.5 font-serif text-[1.4375rem] leading-snug text-[#2B2723] group-hover:text-[#80672D] transition-colors line-clamp-2">
             {product.name}
           </h2>
           {!isPlaceholderText(product.colours) && (
@@ -171,17 +171,17 @@ function CustomOrderCard({ offset = false }) {
         <span className="w-12 h-12 rounded-full border border-[#B89B55]/50 bg-[#FDFBF7] flex items-center justify-center text-[#80672D] mb-5 group-hover:scale-105 transition-transform">
           <Sparkles className="w-5 h-5" strokeWidth={1.35} />
         </span>
-        <p className="text-[10px] tracking-[0.28em] uppercase text-[#80672D]">
+        <p className="text-[11px] tracking-[0.26em] uppercase text-[#80672D]">
           Made to Measure
         </p>
-        <h3 className="mt-2 font-serif text-[30px] leading-tight text-[#2B2723]">
+        <h3 className="mt-2 font-serif text-[1.875rem] leading-tight text-[#2B2723]">
           Custom <span className="italic text-[#5A0F24]">Order</span>
         </h3>
-        <p className="mt-3 text-[14px] leading-relaxed text-[#2B2723]/75 max-w-[230px]">
+        <p className="mt-3 text-[0.875rem] leading-relaxed text-[#2B2723]/75 max-w-[14.375rem]">
           Dreaming of a unique shade, weave, or silhouette? Let&apos;s design it
           together.
         </p>
-        <span className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#B89B55] group-hover:bg-[#a98d49] text-[#2B2723] px-6 py-2.5 text-[10.5px] font-medium tracking-[0.18em] uppercase transition-colors">
+        <span className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#B89B55] group-hover:bg-[#a98d49] text-[#2B2723] px-6 py-2.5 text-[11px] font-medium tracking-[0.18em] uppercase transition-colors">
           <WhatsAppIcon className="w-3.5 h-3.5" />
           <span>WhatsApp Us</span>
         </span>
@@ -643,10 +643,10 @@ export default function CollectionsPage() {
           className="relative bg-[#F6F0E4] min-h-[90vh] pt-28 pb-16 lg:pt-32 lg:pb-20 flex flex-col justify-between overflow-hidden"
         >
           {/* Very faint gold jaali patterns in opposite corners */}
-          <JaaliCorner className="absolute -top-24 -left-24 w-[380px] lg:w-[440px] h-[380px] lg:h-[440px] opacity-[0.09]" />
-          <JaaliCorner className="absolute -bottom-24 -right-24 w-[380px] lg:w-[440px] h-[380px] lg:h-[440px] opacity-[0.09]" />
+          <JaaliCorner className="absolute -top-24 -left-24 w-[23.75rem] lg:w-[27.5rem] h-[23.75rem] lg:h-[27.5rem] opacity-[0.09]" />
+          <JaaliCorner className="absolute -bottom-24 -right-24 w-[23.75rem] lg:w-[27.5rem] h-[23.75rem] lg:h-[27.5rem] opacity-[0.09]" />
 
-          {/* Centred Large Heading (88px on lg+, no breadcrumb) */}
+          {/* Centred Large Heading (88px at 1920px, proportional rem on laptops, no breadcrumb) */}
           <motion.div
             initial={shouldReduceMotion ? false : { opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
@@ -658,16 +658,16 @@ export default function CollectionsPage() {
               <span>Curated Lookbook</span>
               <span className="w-7 h-[1px] bg-[#B89B55]" />
             </p>
-            <h1 className="font-serif text-[62px] lg:text-[88px] leading-[1] text-[#2B2723] tracking-[0.01em]">
+            <h1 className="font-serif text-[3.875rem] lg:text-[5.5rem] leading-[1] text-[#2B2723] tracking-[0.01em]">
               The <span className="italic text-[#5A0F24]">Collection</span>
             </h1>
-            <p className="mt-4 text-[17px] lg:text-[18px] text-[#2B2723]/75">
+            <p className="mt-4 text-[1.0625rem] lg:text-[1.125rem] text-[#2B2723]/75">
               Timeless bridal, ethnic, and party silhouettes crafted in Bhilwara.
             </p>
           </motion.div>
 
           {/* Three-Arch Composition: Tall Centre Arch + Two Shorter Side Arches */}
-          <div className="relative z-10 max-w-[1160px] mx-auto w-full px-8 lg:px-14 mt-10 lg:mt-12 grid grid-cols-3 gap-6 lg:gap-10 items-end">
+          <div className="relative z-10 max-w-[72.5rem] mx-auto w-full px-8 lg:px-14 mt-10 lg:mt-12 grid grid-cols-3 gap-6 lg:gap-10 items-end">
             {/* Left shorter arch */}
             <motion.div
               style={shouldReduceMotion ? undefined : { y: sideArchY }}
@@ -734,8 +734,8 @@ export default function CollectionsPage() {
         </section>
 
         {/* 2. Static Editorial Toolbar: Centred Serif Tabs + Minimal Line Search/Sort/Count Row */}
-        <div className="bg-[#FDFBF7] pt-12 pb-6">
-          <div className="max-w-[1360px] mx-auto px-8 lg:px-14">
+        <div id="collection-toolbar" className="bg-[#FDFBF7] pt-12 pb-6 scroll-mt-[5.25rem]">
+          <div className="max-w-[85rem] mx-auto px-8 lg:px-14">
             {/* Centred Category Tabs in Serif with Sliding Gold Underline */}
             <div
               className="flex items-center justify-center gap-8 lg:gap-12 border-b border-[#B89B55]/20"
@@ -751,7 +751,7 @@ export default function CollectionsPage() {
                     role="tab"
                     aria-selected={active}
                     onClick={() => setCategorySlug(cat.slug)}
-                    className={`relative pb-4 font-serif text-[21px] lg:text-[23px] tracking-[0.02em] transition-colors cursor-pointer ${
+                    className={`relative pb-4 font-serif text-[1.3125rem] lg:text-[1.4375rem] tracking-[0.02em] transition-colors cursor-pointer ${
                       active
                         ? 'text-[#5A0F24] italic'
                         : 'text-[#2B2723]/65 hover:text-[#2B2723]'
@@ -825,7 +825,7 @@ export default function CollectionsPage() {
         {visibleProducts.length > 0 ? (
           <>
             {/* First 3 Products */}
-            <section className="max-w-[1360px] mx-auto px-8 lg:px-14 pt-12 pb-24 lg:pb-32">
+            <section className="max-w-[85rem] mx-auto px-8 lg:px-14 pt-12 pb-24 lg:pb-32">
               <motion.div
                 layout
                 className="grid grid-cols-3 gap-x-10 lg:gap-x-14 gap-y-16 items-start"
@@ -849,16 +849,16 @@ export default function CollectionsPage() {
               </motion.div>
             </section>
 
-            {/* Full-Width Story Band After First 3 Products */}
+            {/* Full-Width Story Band After First 3 Products (70vh, full face & outfit uncropped) */}
             {desktopRest.length > 0 && (
               <section className="bg-[#F6F0E4] my-4">
-                <div className="max-w-[1360px] mx-auto grid grid-cols-12 items-center">
-                  <div className="col-span-6 overflow-hidden aspect-[4/3] lg:aspect-[5/4] bg-[#FDFBF7]">
+                <div className="max-w-[85rem] mx-auto min-h-[70vh] grid grid-cols-12 items-center">
+                  <div className="col-span-6 px-8 py-10 flex items-center justify-center bg-[#F6F0E4]">
                     <img
                       src={COLLECTION_HERO_MEDIA.desktopStoryBand}
                       alt="NB – Nanad Bhabhi bridal drape"
                       loading="lazy"
-                      className="w-full h-full object-cover object-top"
+                      className="max-h-[58vh] w-auto object-contain rounded-t-full rounded-b-sm shadow-[0_22px_50px_rgba(43,39,35,0.12)]"
                     />
                   </div>
                   <div className="col-span-6 px-10 lg:px-20 py-14">
@@ -866,11 +866,11 @@ export default function CollectionsPage() {
                       <span className="w-8 h-[1px] bg-[#B89B55]" />
                       <span>The Atelier Note</span>
                     </p>
-                    <blockquote className="font-serif italic text-[32px] lg:text-[44px] leading-[1.2] text-[#2B2723]">
+                    <blockquote className="font-serif italic text-[2rem] lg:text-[2.75rem] leading-[1.2] text-[#2B2723]">
                       “Every drape carries a story — tailored to feel
                       effortlessly yours.”
                     </blockquote>
-                    <p className="mt-5 text-[15px] text-[#2B2723]/70">
+                    <p className="mt-5 text-[0.9375rem] text-[#2B2723]/70">
                       NB – Nanad Bhabhi · Bapu Nagar, Bhilwara
                     </p>
                   </div>
@@ -880,7 +880,7 @@ export default function CollectionsPage() {
 
             {/* Remaining Products + Custom Order Filler If Last Row Is Incomplete */}
             {desktopRest.length > 0 && (
-              <section className="max-w-[1360px] mx-auto px-8 lg:px-14 pt-20 pb-32">
+              <section className="max-w-[85rem] mx-auto px-8 lg:px-14 pt-20 pb-32">
                 <motion.div
                   layout
                   className="grid grid-cols-3 gap-x-10 lg:gap-x-14 gap-y-20 items-start"

@@ -16,7 +16,7 @@ export default function ScrollManager() {
   const location = useLocation();
   const navType = useNavigationType();
   const smoothScroll = useSmoothScroll();
-  const prevKeyRef = useRef(location.key);
+  const prevPathRef = useRef(location.pathname);
 
   useEffect(() => {
     const saveCurrent = () => {
@@ -30,8 +30,8 @@ export default function ScrollManager() {
   }, [location.key]);
 
   useEffect(() => {
-    const isSamePath = prevKeyRef.current === location.key;
-    prevKeyRef.current = location.key;
+    const isSamePath = prevPathRef.current === location.pathname;
+    prevPathRef.current = location.pathname;
 
     if (location.hash) {
       const targetSelector = location.hash;
